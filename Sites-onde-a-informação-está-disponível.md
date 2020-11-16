@@ -1,21 +1,68 @@
-## Minas Gerais
+## Acre
 
-- É possível identificar a relação de comarcas e municípios através deste documento 
-- link: http://www8.tjmg.jus.br/info/pdf/index.jsp?uri=/servicos/gj/guia/docs/comarcas.pdf
+## Alagoas
 
-## Rio de janeiro
+## Amapá
 
-- O máximo de informação que dá para chegar no Rio de Janeiro é este mapa. 
-- link: http://www.tjrj.jus.br/web/guest/consultas/endereco_telefones/mapa-rj
+## Amazonas
 
 ## Bahia
 
 - No TJBA, no link abaixo, há uma página de "Comarcas". Nesta página, há 3 listas: Comarcas Ativas, Comarcas Agregadas e Desativadas e Comarcas e Distritos Judiciais. Essa terceira lista relaciona municípios e distritos com as comarcas. Como os distritos estão contidos dentro das comarcas, a informação fica repetida. Mas de qualquer jeito, é por meio dela que podemos relacionar distritos com comarcas. 
 - link: http://www5.tjba.jus.br/corregedoria/comarcas/
 
+## Ceará 
+
+## Distrito Federal
+
+## Espírito Santo
+
+## Goiás
+
+## Maranhão
+
+## Mato Grosso 
+
+## Mato Grosso do Sul
+
+## Minas Gerais
+
+- É possível identificar a relação de comarcas e municípios através deste documento 
+- link: http://www8.tjmg.jus.br/info/pdf/index.jsp?uri=/servicos/gj/guia/docs/comarcas.pdf
+
+## Pará
+
+## Paraíba
+
 ## Paraná
 
 - Na página de "Endereços, Comarcas e Organograma" do TJPR, há três listas de endereços: Endereços, Comarcas e Organograma. Na segunda lista, Comarcas, há uma lista com todas as comarcas e todos os endereços correspondentes a essa comarca. Além disso, há uma relação entre as comarcas e as circunscrições de cada comarca. As circunscrições carregam as informações dos municípios que são abrangidos por aquela comarca. 
 - link: https://www.tjpr.jus.br/endereco-de-orgaos-do-judiciario
 
+## Pernambuco
 
+## Piauí 
+- A página "Estrutura Organizacional" traz as listas "Comarca de Teresina" e "Comarcas (Interior)". As duas listas vão funcionar da mesma maneira.
+1. Toda a comarca tem o nome de um município. Se uma comarca contiver mais municípios do que aquele que deu o nome da comarca, vai existir um campo chamado "Termos Judiciários da Comarca _____". Esse campo traz uma lista dos demais municípios que compõe aquela comarca. Entretanto, ele não traz o nome do município principal. Então para relacionarmos todos os municípios do Piaui com suas comarcas, temos que juntar as informações do título da comarca com as informações desse campo "Termos Judiciários da Comarca ______"
+- link: http://www.tjpi.jus.br/intranet/tjpi/EstruturaOrganizacional#!/comarcasInterior
+
+## Rio de janeiro
+
+- O máximo de informação que dá para chegar no Rio de Janeiro é este mapa. 
+- link: http://www.tjrj.jus.br/web/guest/consultas/endereco_telefones/mapa-rj
+
+## Rio Grande do Norte
+
+## Rio Grande do Sul
+
+## Rondônia
+
+## Roraima
+
+## Santa Catarina
+
+## São Paulo
+
+## Sergipe
+
+## Tocantins
