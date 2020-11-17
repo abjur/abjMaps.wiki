@@ -45,11 +45,13 @@
 
 ## Goiás
 
-- Não encontrado
+- A informação está no COJ, no Anexo I. O anexo é um quadro que contém as informações Nº, Comarca, Município e Distritos. Queremos apenas Comarca e Municípios. Neste caso, o município sede está explícito dentro de "Município", igual a PE. 
+- link: https://legisla.casacivil.go.gov.br/pesquisa_legislacao/86732/lei-9129
 
 ## Maranhão
 
-- Não encontrado
+- A informação está no site do Migalhas, que tem uma arquivo do COJ que contém um Anexo. O Anexo Único estabelece a relação entre comarcas e municípios. No caso a comarca fica indicada ao lado de um número, por exemplo "01 - ALCÂNTARA". Abaixo deste número há escrito os termos, ou seja, os municípios que fazem parte desta comarca. Há duas possibilidades aqui. Ou está escrito "termo único", o que significa que o nome da comarca é o nome do único município que faz parte, ou estão escritos os nomes de todos municípios, inclusive o município-sede. 
+- link: https://migalhas.uol.com.br/arquivo_artigo/art20130409-13.pdf
 
 ## Mato Grosso 
 
@@ -83,7 +85,9 @@
 
 ## Pernambuco
 
-- Não encontrado
+- A informação está disponível no COJ, no Anexo 1. Esse anexo dá um quadro com as informações Circunscrição, Sede, Comarca, Termo Judiciário. No caso, queremos as informações Sede e Comarca. Em "sede", a gente encontra o nome da comarca. E em "comarca" nós encontramos os municípios que fazem parte daquela comarca. Este é o único caso em que a coluna de municípios repete o município sede. 
+- link: https://www.tjpe.jus.br/documents/10180/237380/C%C3%B3digo+de+Organiza%C3%A7%C3%A3o+Judici%C3%A1ria_COJE.pdf/10addc3f-53d1-4c70-9ba1-7b4334ece12a
+- Caso aquele link não funcione, ele pode ser acessado por meio daqui também: https://www.tjpe.jus.br/codigo-de-organizacao-judiciaria
 
 ## Piauí 
 - A página "Estrutura Organizacional" traz as listas "Comarca de Teresina" e "Comarcas (Interior)". As duas listas vão funcionar da mesma maneira.
@@ -92,8 +96,9 @@
 
 ## Rio de janeiro
 
-- O máximo de informação que dá para chegar no Rio de Janeiro é este mapa. 
-- link: http://www.tjrj.jus.br/web/guest/consultas/endereco_telefones/mapa-rj
+- O Anexo II traz as informações que precisamos. Precisamos das colunas de "Comarca" e "Nome oficial". 
+- link: http://cgj.tjrj.jus.br/documents/10136/18186/codjerj.pdf?=v00
+- O resultado tem que ficar próximo disso http://www.tjrj.jus.br/web/guest/consultas/endereco_telefones/mapa-rj
 
 ## Rio Grande do Norte
 
